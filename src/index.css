@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+:root {
+  --color-primary: #181A2A;
+  --color-secondary: #4B6BFB;
+}
+
+.dark {
+  @apply bg-gray-900 text-white
+}
